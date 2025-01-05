@@ -45,6 +45,6 @@ If you have any questions about this privacy policy, you may contact me directly
 
 ---
 
-**Effective Date:** [Insert date]
+**Effective Date:** 01/05/2025
 
 This privacy policy is created to protect my personal use of this App and to clarify my position on unauthorized access or data submission.
